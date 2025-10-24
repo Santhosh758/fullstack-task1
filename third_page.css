@@ -1,0 +1,225 @@
+.third_page_container{
+
+    display: flex;
+    width: 100%;
+    position: relative;
+    margin-left: 50px;
+    gap: 15px;
+   
+    
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    p{
+         font-size: 20px;
+        box-sizing: border-box;
+        margin-left: 5px;
+        text-align: center;
+    }
+    
+    }
+
+.third_page_head{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+
+
+
+
+
+:root {
+    --main-text-color: #333;
+    --sub-text-color: #666;
+    --orange-highlight: #ff5722; 
+    --original-price-color: #999;
+    --background-color: #f7f7f7; 
+    --card-background: #fff;
+    --star-color: gold;
+    --button-bg: #e65100;
+}
+.navigationP_controls{
+    display: flex;
+    gap: 10px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif; 
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--main-text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    position: relative;
+    min-height: 100vh;
+}
+
+.intro-text {
+    align-self: flex-start;
+    margin-left: 10%; 
+    font-size: 1em;
+    color: var(--sub-text-color);
+    margin-bottom: 20px;
+}
+
+.destinations-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    width: 80%; 
+    margin-bottom: 40px;
+}
+
+.destination-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1; 
+    max-width: 250px; 
+}
+
+.card-image {
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px; 
+    margin-bottom: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.third_img{
+    height: 100px;
+    width: 100px;
+}
+
+.book-now {
+    background-color: var(--button-bg);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.faint-icon {
+    width: 30px;
+    height: 30px;
+    border: 2px solid rgba(255, 255, 255, 0.5); /* Example faint circle */
+    border-radius: 50%;
+    opacity: 0.5;
+}
+
+
+.city-name {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.rating {
+    font-size: 0.9em;
+    color: var(--main-text-color);
+}
+
+.rating::before {
+    content: '';
+    color: var(--star-color);
+    margin-right: 2px;
+}
+
+.details {
+    display: flex;
+    align-items: baseline;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+.country {
+    color: var(--sub-text-color);
+    margin-right: 15px;
+}
+
+.original-price {
+    color: var(--original-price-color);
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+
+.discounted-price {
+    color: var(--orange-highlight);
+    font-weight: bold;
+    font-size: 1em; 
+}
+
+.navigation-controls {
+    width: 100%;
+    flex-direction: row;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+  
+    align-self: flex-start;
+    margin-left: calc(10% + 20px); 
+}
+
+.nav-arrow {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--sub-text-color);
+    background-color: transparent;
+    color: var(--sub-text-color);
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 3px; 
+}
+
+.nav-arrow.orange-bg {
+    background-color: var(--orange-highlight);
+    border-color: var(--orange-highlight);
+    color: white;
+}
+
+
+
+
+.percentage {
+    padding: 0 10px;
+    border-left: 1px solid #555;
+    border-right: 1px solid #555;
+    margin: 0 5px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.fullscreen {
+    font-size: 1.4em;
+}

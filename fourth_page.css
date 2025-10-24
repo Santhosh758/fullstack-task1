@@ -1,0 +1,217 @@
+:root {
+    --primary-color: #ff9966; 
+    --text-color: #333;
+    --light-text-color: #666;
+    --background-color: #f8f8f8;
+    --card-bg: #fff;
+    --rating-color: #ffc107;
+    --icon-color: #ff6347; 
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+/* Header Styling */
+.page-header {
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header-content {
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: var(--text-color);
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.highlight {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.page-header p {
+    color: var(--light-text-color);
+    font-size: 1.1em;
+    margin-top: 0;
+}
+
+.header-decor {
+    position: absolute;
+    top: 0;
+    right: 50px; 
+    opacity: 0.3;
+}
+
+.palm-trees {
+    font-size: 3em;
+}
+
+.navigation-arrows {
+    position: absolute;
+    top: 50%; 
+    right: 0;
+    transform: translateY(-50%);
+    display: flex;
+    gap: 10px;
+    margin-top: 50px; }
+
+.arrow-btn {
+    background-color: transparent;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.next-arrow {
+    background-color: var(--primary-color);
+    color: var(--card-bg);
+    border: none;
+}
+
+.arrow-btn:hover {
+    opacity: 0.8;
+}
+
+.destination-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 30px; 
+}
+
+.card {
+    flex: 1;
+    min-width: 300px;
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card-image-placeholder {
+    height: 250px; 
+    background-size: cover;
+    background-position: center;
+}
+
+.rome {
+    background-image: url('assets/fourth_page_img/rome.png'); 
+    
+    
+    background-size: cover;
+}
+
+.london {
+    background-image: url('assets/fourth_page_img/london\,uk.png');
+    background-size: cover;
+}
+
+.osaka {
+    background-image: url('assets/fourth_page_img/osaka,japan.png');
+   
+    background-size: cover;
+}
+
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 15px 15px 5px;
+}
+
+.location {
+    font-size: 1.2em;
+    color: var(--text-color);
+    margin: 0;
+    font-weight: 600;
+}
+
+.price {
+    font-size: 1.2em;
+    color: var(--primary-color);
+    font-weight: 700;
+    margin: 0;
+}
+
+.card-details {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 15px 15px;
+    font-size: 0.9em;
+    color: var(--light-text-color);
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+}
+
+.detail-item .icon {
+    margin-right: 5px;
+    color: var(--icon-color);
+}
+
+.trip-duration .icon {
+    /* Specific styling for the plane icon, making it a bit orange-red */
+    color: #cc5500;
+}
+
+.rating .icon {
+    /* Specific styling for the star icon */
+    color: var(--rating-color);
+}
+
+/* Optional: Responsiveness for smaller screens */
+@media (max-width: 1000px) {
+    .destination-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .card {
+        min-width: 45%;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 650px) {
+    .card {
+        min-width: 100%;
+    }
+    .navigation-arrows {
+        /* Move arrows below the main header content on smaller screens */
+        position: static;
+        transform: none;
+        margin-top: 20px;
+        justify-content: center;
+    }
+    .header-decor {
+        display: none;
+    }
+}
